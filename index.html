@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!doctype html>
 <html lang="en">
   <head>
@@ -322,3 +323,507 @@
     </dialog>
   </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TileVista | Premium Tiles & Interior Collections</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #B45309 0%, #F59E0B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg { background: linear-gradient(135deg, #B45309 0%, #F59E0B 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-layer-group gradient-text"></i>
+                <span>Tile<span class="gradient-text">Vista</span></span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-gray-600">
+                <a href="#home" class="hover:text-amber-600 transition-colors">Home</a>
+                <a href="#about" class="hover:text-amber-600 transition-colors">About</a>
+                <a href="#collections" class="hover:text-amber-600 transition-colors">Collections</a>
+                <a href="#gallery" class="hover:text-amber-600 transition-colors">Gallery</a>
+                <a href="#features" class="hover:text-amber-600 transition-colors">Features</a>
+                <a href="#contact" class="hover:text-amber-600 transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleCart(true)" class="relative p-2 text-gray-600 hover:text-amber-600 transition-colors">
+                    <i class="fa-solid fa-box-open text-xl"></i>
+                    <span id="cart-count" class="absolute -top-1 -right-1 bg-amber-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold scale-0 transition-transform">0</span>
+                </button>
+                <button class="gradient-bg text-white px-6 py-2.5 rounded-full font-medium shadow-lg shadow-amber-500/20 hover:opacity-95 transition-all hidden sm:block">
+                    Request Catalog
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="max-w-7xl mx-auto px-6 pt-12 pb-16 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-8">
+            <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-700 px-4 py-2 rounded-full text-sm font-semibold">
+                <i class="fa-solid fa-sparkles"></i> Free Sample Architecture Kit Available!
+            </div>
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 leading-[1.15]">
+                Luxury Tiles for <br>
+                <span class="gradient-text">Modern Spaces.</span>
+            </h1>
+            <p class="text-lg text-gray-500 max-w-md leading-relaxed">
+                Experience world-class ceramic, porcelain, marble and designer surfaces inspired by contemporary international architecture.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <div class="relative flex-1 max-w-md">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-lg"></i>
+                    <input type="text" placeholder="Search marble, porcelain, wood finishes..." class="w-full pl-12 pr-4 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors shadow-sm">
+                </div>
+                <button class="gradient-bg text-white px-8 py-4 rounded-2xl font-semibold shadow-lg shadow-amber-500/30 hover:opacity-95 transition-all whitespace-nowrap">
+                    Explore Trends
+                </button>
+            </div>
+        </div>
+        <div class="relative flex justify-center">
+            <div class="absolute inset-0 bg-gradient-to-tr from-amber-200 to-orange-100 rounded-full filter blur-3xl opacity-40 -z-10 transform scale-90"></div>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Luxury Interior Tiles" class="rounded-3xl shadow-2xl object-cover w-full max-w-lg aspect-[4/3]">
+        </div>
+    </section>
+
+    <!-- Company Info Stats Grid -->
+    <section class="max-w-7xl mx-auto px-6 mb-24">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 bg-white border border-gray-100 rounded-[2rem] p-8 shadow-sm">
+            <div class="text-center space-y-1 border-r border-gray-100 last:border-0">
+                <h2 class="text-4xl font-extrabold text-gray-950">25+</h2>
+                <p class="text-sm font-medium text-gray-400 uppercase tracking-wider">Years Experience</p>
+            </div>
+            <div class="text-center space-y-1 md:border-r border-gray-100 last:border-0">
+                <h2 class="text-4xl font-extrabold text-gray-950">500+</h2>
+                <p class="text-sm font-medium text-gray-400 uppercase tracking-wider">Collections</p>
+            </div>
+            <div class="text-center space-y-1 border-r border-gray-100 last:border-0">
+                <h2 class="text-4xl font-extrabold text-gray-950">150+</h2>
+                <p class="text-sm font-medium text-gray-400 uppercase tracking-wider">Global Dealers</p>
+            </div>
+            <div class="text-center space-y-1 last:border-0">
+                <h2 class="text-4xl font-extrabold text-gray-950">60+</h2>
+                <p class="text-sm font-medium text-gray-400 uppercase tracking-wider">Countries Served</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-12 grid lg:grid-cols-2 gap-16 items-center mb-24">
+        <div class="relative flex justify-center order-2 lg:order-1">
+            <div class="absolute inset-0 bg-gradient-to-tr from-amber-100 to-zinc-200 rounded-full filter blur-3xl opacity-30 -z-10"></div>
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Tile Manufacturing" class="rounded-[2.5rem] shadow-xl object-cover w-full max-w-md aspect-[3/4]">
+        </div>
+        <div class="space-y-6 order-1 lg:order-2">
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block">About Us</span>
+            <h2 class="text-4xl font-extrabold text-gray-900 leading-tight">Creating Beautiful Modern Interiors Since 1998</h2>
+            <p class="text-gray-500 leading-relaxed">
+                TileVista manufactures premium ceramic, porcelain, and luxury architectural stone surfaces configured with state-of-the-art Italian technological systems. 
+            </p>
+            <p class="text-gray-500 leading-relaxed">
+                We design and supply custom high-end product collections optimized for luxury residential properties, boutique hotels, elite shopping ecosystems, and sophisticated corporate landscapes globally.
+            </p>
+            <div class="pt-4">
+                <a href="#contact" class="inline-flex items-center gap-2 border-2 border-gray-900 text-gray-900 px-8 py-3.5 rounded-full font-semibold hover:bg-gray-900 hover:text-white transition-all">
+                    Consult an Architect <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section with Dynamic Filtering -->
+    <section id="collections" class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">Our Collections</span>
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Premium Surface Architectures</h2>
+                <p class="text-gray-500">Curated boutique architectural slabs designed using resilient raw components to accommodate precise layout concepts.</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-16">
+                <button onclick="filterMenu('all')" id="btn-all" class="filter-btn active bg-gray-900 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md shadow-gray-900/10">All Materials</button>
+                <button onclick="filterMenu('marble')" id="btn-marble" class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-medium transition-all">Luxury Marble</button>
+                <button onclick="filterMenu('porcelain')" id="btn-porcelain" class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-medium transition-all">Porcelain</button>
+                <button onclick="filterMenu('wood')" id="btn-wood" class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-medium transition-all">Wood Finishes</button>
+                <button onclick="filterMenu('outdoor')" id="btn-outdoor" class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-medium transition-all">Outdoor</button>
+            </div>
+
+            <!-- Tile Grid Container -->
+            <div id="food-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Generated dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- App / Real-Time Project Tracking Promo Section -->
+    <section id="promo" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="gradient-bg rounded-[3rem] p-12 lg:p-20 text-white flex flex-col lg:flex-row items-center justify-between gap-12 relative overflow-hidden shadow-xl shadow-amber-500/10">
+            <div class="space-y-6 max-w-xl z-10">
+                <h2 class="text-4xl lg:text-5xl font-bold leading-tight">Visualize Surfaces In Real-Time</h2>
+                <p class="text-white/80 text-lg leading-relaxed">Download the TileVista AR app to instantly project dynamic tile catalogs, measure room scales, and view customized layout pricing calculations.</p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <button class="bg-white text-gray-900 px-6 py-3 rounded-xl font-semibold inline-flex items-center gap-3 hover:bg-gray-50 transition-colors"><i class="fa-brands fa-apple text-2xl"></i> App Store</button>
+                    <button class="bg-gray-900 text-white px-6 py-3 rounded-xl font-semibold inline-flex items-center gap-3 hover:bg-gray-800 transition-colors"><i class="fa-brands fa-google-play text-xl"></i> Google Play</button>
+                </div>
+            </div>
+            <div class="relative w-full max-w-sm aspect-square flex items-center justify-center z-10">
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-6 w-72 text-gray-900 shadow-2xl border border-white/20 transform rotate-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center text-white"><i class="fa-solid fa-truck-fast"></i></div>
+                        <div>
+                            <p class="font-bold text-white text-sm">Samples Dispatched</p>
+                            <p class="text-xs text-white/70">ETA: Arriving Tomorrow</p>
+                        </div>
+                    </div>
+                    <div class="w-full bg-white/20 h-2 rounded-full overflow-hidden">
+                        <div class="w-4/5 h-full bg-white rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery Section -->
+    <section id="gallery" class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="mb-12 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">Showcase</span>
+                <h2 class="text-4xl font-bold text-gray-900">Architectural Project Gallery</h2>
+            </div>
+            <p class="text-gray-500 max-w-sm">Real-world spaces utilizing premium TileVista textures across residential and commercial developments.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=600&q=80" alt="Gallery 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80" alt="Gallery 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Gallery 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="Gallery 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Gallery 5" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="overflow-hidden rounded-3xl aspect-square bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Gallery 6" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Features Grid -->
+    <section id="features" class="bg-gray-900 text-white py-24 rounded-[3.5rem] my-12 max-w-[95%] mx-auto px-8 lg:px-16">
+        <div class="max-w-3xl mb-16">
+            <span class="text-xs font-bold text-amber-500 uppercase tracking-widest block mb-2">Engineering Standards</span>
+            <h2 class="text-4xl font-bold">Why Architects Specify TileVista</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-award"></i></div>
+                <h3 class="text-xl font-bold">Premium Quality</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Grade-A refined raw components calibrated for precise structural equilibrium.</p>
+            </div>
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-shield"></i></div>
+                <h3 class="text-xl font-bold">Scratch Resistant</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">High Mohs hardness rating surfaces optimized against profound abrasions.</p>
+            </div>
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-droplet"></i></div>
+                <h3 class="text-xl font-bold">Water Resistant</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Near-zero water absorption coefficients ideal for heavy moisture areas.</p>
+            </div>
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-fire"></i></div>
+                <h3 class="text-xl font-bold">Heat Resistant</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Fireproof structural properties that withstand elevated temperature vectors.</p>
+            </div>
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-leaf"></i></div>
+                <h3 class="text-xl font-bold">Eco Friendly</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Sustainable execution footprints formulated via recyclable configurations.</p>
+            </div>
+            <div class="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 text-xl"><i class="fa-solid fa-building"></i></div>
+                <h3 class="text-xl font-bold">Italian Technology</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Manufactured on precise SACMI press lines ensuring supreme quality slabs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews / Testimonials -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">Testimonials</span>
+            <h2 class="text-4xl font-bold text-gray-900">Trusted by Global Creators</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+                <div class="text-amber-500 space-x-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-gray-600 italic text-lg">"The precision and density of TileVista's porcelain tiles are unmatched. They have successfully become our top specification recommendation across all premium residential blueprints."</p>
+                <div>
+                    <h4 class="font-bold text-gray-900">— Principal Architect</h4>
+                    <p class="text-xs text-gray-400 font-medium">Studio Vanguard Group</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+                <div class="text-amber-500 space-x-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-gray-600 italic text-lg">"Outstanding design continuity and beautiful marble finishes. The technical guidance and sample kit logistics significantly simplified our luxury hotel project launch."</p>
+                <div>
+                    <h4 class="font-bold text-gray-900">— Luxury Interior Designer</h4>
+                    <p class="text-xs text-gray-400 font-medium">Atelier Luxe Interiors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="max-w-3xl mx-auto px-6 pb-24 text-center">
+        <div class="mb-12">
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">Get In Touch</span>
+            <h2 class="text-3xl font-bold text-gray-900">Connect With Our Project Consultants</h2>
+        </div>
+        <form onsubmit="alert('Thank you! Our architecture representative will contact you within 24 hours.'); this.reset(); return false;" class="space-y-4 bg-white p-8 rounded-[2.5rem] border border-gray-100 shadow-xl shadow-gray-200/40">
+            <div class="grid sm:grid-cols-2 gap-4">
+                <input type="text" required placeholder="Your Name" class="w-full px-5 py-3.5 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors text-sm">
+                <input type="email" required placeholder="Email Address" class="w-full px-5 py-3.5 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors text-sm">
+            </div>
+            <input type="text" required placeholder="Phone Number" class="w-full px-5 py-3.5 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors text-sm">
+            <textarea required rows="4" placeholder="Describe your commercial or residential project needs..." class="w-full px-5 py-3.5 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors text-sm"></textarea>
+            <button type="submit" class="w-full gradient-bg text-white py-4 rounded-xl font-semibold shadow-lg shadow-amber-500/20 hover:opacity-95 transition-all">
+                Send Architecture Inquiry
+            </button>
+        </form>
+    </section>
+
+    <!-- Sample Inquiry Drawer Shopping Cart -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 pointer-events-none">
+        <div id="cart-overlay" onclick="toggleCart(false)" class="absolute inset-0 bg-black/40 opacity-0 pointer-events-auto transition-opacity duration-300"></div>
+        <div id="cart-panel" class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl transform translate-x-full pointer-events-auto transition-transform duration-300 flex flex-col">
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center">
+                <h3 class="text-xl font-bold text-gray-900 flex items-center gap-2"><i class="fa-solid fa-box-archive text-amber-600"></i> Sample Basket</h3>
+                <button onclick="toggleCart(false)" class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div id="cart-items" class="p-6 flex-1 overflow-y-auto space-y-4">
+                <!-- Basket items managed via script -->
+            </div>
+
+            <div class="p-6 border-t border-gray-100 space-y-4 bg-gray-50">
+                <div class="flex justify-between items-center text-gray-500"><p>Sample Slabs Price</p><p class="font-semibold text-gray-900">$0.00 (Free)</p></div>
+                <div class="flex justify-between items-center text-gray-500"><p>Architecture Kit Courier</p><p class="font-semibold text-emerald-600">COMPLIMENTARY</p></div>
+                <div class="border-t border-dashed border-gray-200 pt-4 flex justify-between items-center text-lg font-bold text-gray-900"><p>Total Cost</p><p>$0.00</p></div>
+                <button onclick="openCheckoutModal()" class="w-full gradient-bg text-white py-4 rounded-2xl font-semibold shadow-lg shadow-amber-500/20 hover:opacity-95 transition-opacity mt-2">Proceed to Sample Request</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
+        <div class="bg-white rounded-[2rem] max-w-xl w-full p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeCheckoutModal()" class="absolute top-6 right-6 w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2"><i class="fa-solid fa-truck-ramp-box text-amber-600"></i> Verify Shipment Details</h3>
+            
+            <form id="checkout-form" onsubmit="processPayment(event)" class="space-y-5">
+                <div class="space-y-1">
+                    <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Delivery Logistics</label>
+                    <input type="text" required placeholder="Full Professional Name / Firm" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors">
+                    <input type="text" required placeholder="Architectural Site / Shipping Address" class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors mt-2">
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Business / Project Registration (Optional)</label>
+                    <div class="relative">
+                        <input type="text" placeholder="Project Registration Number / ID" class="w-full pl-12 pr-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-amber-500 transition-colors">
+                        <i class="fa-solid fa-building-columns absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    </div>
+                </div>
+                <button type="submit" id="pay-btn" class="w-full bg-gray-900 text-white py-4 rounded-xl font-semibold shadow-lg hover:bg-gray-800 transition-colors flex items-center justify-center gap-3 mt-4">
+                    <span>Submit Free Dispatch Request</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <a href="#" class="text-xl font-bold tracking-tight text-white flex items-center gap-2"><i class="fa-solid fa-layer-group text-amber-500"></i><span>TileVista</span></a>
+            <p class="text-sm">&copy; 2026 TileVista S.p.A. All architectural rights reserved.</p>
+            <div class="flex gap-6 text-lg">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Functionality Scripts -->
+    <script>
+        // Centralized Architectural Tile Data Store
+        const menuItems = [
+            { id: 1, category: 'marble', title: 'Luxury Italian Marble', rating: 'Premium Grade', time: 'Calacatta Finish', description: 'Polished white base with delicate grey veining, high architectural spec.', img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80' },
+            { id: 2, category: 'porcelain', title: 'Polished Porcelain Slabs', rating: 'Satin Smooth', time: '60x120 cm Sizing', description: 'Ultra-low moisture permeability cores layered with high reflective glass coating.', img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80' },
+            { id: 3, category: 'wood', title: 'Natural Wood Finishes', rating: 'Matte Texture', time: 'Timber Line Look', description: 'Realistic wooden relief strip configurations combining warmth and tile resilience.', img: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80' },
+            { id: 4, category: 'porcelain', title: 'Industrial Concrete Look', rating: 'Modern Style', time: '80x80 cm Sizing', description: 'Brushed structural design mirroring raw modern concrete surfaces flawlessly.', img: 'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=600&q=80' },
+            { id: 5, category: 'marble', title: 'Luxury Mosaic Patterns', rating: 'Accent Elite', time: 'Modular Mesh', description: 'Interwoven custom mosaic profiles engineered to frame detailed accent walls.', img: 'https://images.unsplash.com/photo-1523413555809-0fb8a4a22db9?auto=format&fit=crop&w=600&q=80' },
+            { id: 6, category: 'outdoor', title: 'Weatherproof Outdoor Slabs', rating: 'R11 Anti-Slip', time: '20mm Structural Thickness', description: 'High thermal shock resistance parameters optimal for pool terraces and driveways.', img: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80' }
+        ];
+
+        let cart = [];
+
+        // Dynamic Collection Menu Filtering Controller
+        function renderMenu(items) {
+            const grid = document.getElementById('food-grid');
+            grid.innerHTML = items.map(item => `
+                <div class="group bg-gray-50 rounded-3xl p-4 border border-gray-100 hover:bg-white hover:shadow-xl hover:border-transparent transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-2xl mb-4 aspect-[4/3]">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-amber-800 font-bold px-3 py-1 rounded-full text-xs uppercase tracking-wide">Sample Available</span>
+                    </div>
+                    <div class="px-2 pb-2">
+                        <div class="flex justify-between items-start mb-2 gap-2">
+                            <h3 class="text-xl font-bold text-gray-900 line-clamp-1">${item.title}</h3>
+                            <div class="flex items-center gap-1 text-amber-600 text-xs font-semibold shrink-0 bg-amber-50 px-2 py-0.5 rounded-md"><i class="fa-solid fa-gem"></i> ${item.rating}</div>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-6 line-clamp-2">${item.description}</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-400 font-medium"><i class="fa-solid fa-compass-drafting mr-1"></i> ${item.time}</span>
+                            <button onclick="addToCart(${item.id})" class="w-10 h-10 rounded-full bg-gray-900 text-white flex items-center justify-center hover:bg-amber-600 transition-colors" title="Add Sample to Box"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterMenu(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.className = 'filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-medium transition-all');
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if (activeBtn) activeBtn.className = 'filter-btn bg-gray-900 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md shadow-gray-900/10';
+            
+            if (category === 'all') renderMenu(menuItems);
+            else renderMenu(menuItems.filter(item => item.category === category));
+        }
+
+        // Cart Architecture Functionality
+        function toggleCart(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const overlay = document.getElementById('cart-overlay');
+            const panel = document.getElementById('cart-panel');
+            if (open) {
+                drawer.classList.remove('pointer-events-none');
+                overlay.classList.replace('opacity-0', 'opacity-100');
+                panel.classList.replace('translate-x-full', 'translate-x-0');
+            } else {
+                drawer.classList.add('pointer-events-none');
+                overlay.classList.replace('opacity-100', 'opacity-0');
+                panel.classList.replace('translate-x-0', 'translate-x-full');
+            }
+        }
+
+        function addToCart(id) {
+            const foundItem = menuItems.find(item => item.id === id);
+            const cartItem = cart.find(item => item.id === id);
+            if (cartItem) cartItem.quantity += 1;
+            else cart.push({ ...foundItem, quantity: 1 });
+            updateCartUI();
+        }
+
+        function changeQuantity(id, change) {
+            const item = cart.find(item => item.id === id);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) cart = cart.filter(i => i.id !== id);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items');
+            const countBadge = document.getElementById('cart-count');
+            
+            const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+            if (totalCount > 0) countBadge.classList.replace('scale-0', 'scale-100');
+            else countBadge.classList.replace('scale-100', 'scale-0');
+            countBadge.innerText = totalCount;
+
+            if (cart.length === 0) {
+                container.innerHTML = `<div class="text-center py-12 text-gray-400"><i class="fa-solid fa-box-open text-4xl mb-3 block"></i>Your sample box is empty</div>`;
+            } else {
+                container.innerHTML = cart.map(item => `
+                    <div class="flex items-center gap-4 bg-gray-50 p-3 rounded-2xl border border-gray-100">
+                        <img src="${item.img}" class="w-16 h-16 rounded-xl object-cover">
+                        <div class="flex-1 min-w-0">
+                            <h4 class="font-bold text-gray-900 truncate text-sm">${item.title}</h4>
+                            <p class="text-amber-600 font-medium text-xs mt-0.5">${item.time}</p>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white border border-gray-200 rounded-lg p-1">
+                            <button onclick="changeQuantity(${item.id}, -1)" class="w-5 h-5 flex items-center justify-center text-gray-500 hover:text-gray-900 font-bold">-</button>
+                            <span class="text-xs font-bold w-4 text-center">${item.quantity}</span>
+                            <button onclick="changeQuantity(${item.id}, 1)" class="w-5 h-5 flex items-center justify-center text-gray-500 hover:text-gray-900 font-bold">+</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // Checkout Modal & Fake Gateway Architecture
+        function openCheckoutModal() {
+            if (cart.length === 0) return alert("Add collection samples to your box before requesting dispatch!");
+            toggleCart(false);
+            document.getElementById('checkout-modal').classList.remove('hidden');
+        }
+
+        // Close Checkout
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        // Process Sample Dispatches
+        function processPayment(e) {
+            e.preventDefault();
+            const payBtn = document.getElementById('pay-btn');
+            payBtn.disabled = true;
+            payBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> Arranging Priority Freight Courier...`;
+            
+            setTimeout(() => {
+                alert("✨ Success! Your material sample kit has been approved. Tracking credentials dispatched via email.");
+                cart = [];
+                updateCartUI();
+                closeCheckoutModal();
+                payBtn.disabled = false;
+                payBtn.innerHTML = `<span>Submit Free Dispatch Request</span>`;
+                document.getElementById('checkout-form').reset();
+            }, 2500);
+        }
+
+        // Run Setup Initialization
+        renderMenu(menuItems);
+        updateCartUI();
+    </script>
+</body>
+</html>
+>>>>>>> origin/main

@@ -1,4 +1,5 @@
 # TileVista
+<<<<<<< HEAD
 
 TileVista is a premium tile catalogue and sample-request web project for the Advanced Application Development and Deployment assignment.
 
@@ -54,3 +55,6 @@ Before commercial use, replace the model with one licensed for that use or set `
 ## Important security note
 
 The browser password section only demonstrates password-policy evaluation. Do not store real passwords in browser storage. Real authentication should use HTTPS, a server-side password-hashing library such as Argon2id, secure sessions/tokens, rate limiting, and a production database.
+=======
+A digital platform offering luxury architectural tiles, including premium ceramic, porcelain, marble, and designer surfaces inspired by contemporary international architecture.
+>>>>>>> origin/main
