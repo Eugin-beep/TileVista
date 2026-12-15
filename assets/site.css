@@ -262,8 +262,7 @@ h2 {
   overflow: hidden;
 }
 .card img,
-#detail img,
-#rooms img {
+#detail img {
   width: 100%;
   object-fit: cover;
   border-radius: 10px;
@@ -274,8 +273,7 @@ h2 {
   aspect-ratio: 1.15;
   transition: 0.35s;
 }
-.card:hover img,
-#rooms button:hover {
+.card:hover img {
   filter: brightness(0.85);
 }
 .card svg {
@@ -326,21 +324,15 @@ dialog .pill,
   background: var(--ink);
   color: white;
 }
-#catalog,
-#rooms {
+#catalog {
   width: min(900px, 94vw);
 }
 #results {
   grid-template-columns: repeat(3, 1fr);
 }
-#results button,
-#rooms button {
+#results button {
   font: 21px Georgia;
   text-align: left;
-}
-#rooms button {
-  margin-bottom: 22px;
-  width: 100%;
 }
 #detail img {
   max-height: 34svh;
@@ -382,8 +374,7 @@ h3 {
   font-size: 27px;
   margin: 24px 0 18px;
 }
-output,
-#rules {
+output {
   display: block;
   margin-top: 16px;
   line-height: 1.7;

@@ -340,23 +340,3 @@ $("#weather").onsubmit = async (e) => {
     button.disabled = false;
   }
 };
-$("#show").onchange = (e) =>
-  ($("#password").type = e.target.checked ? "text" : "password");
-function checkPassword() {
-  const p = $("#password").value;
-  const rules = {
-    "12 or more characters": p.length >= 12,
-    Uppercase: /[A-Z]/.test(p),
-    Lowercase: /[a-z]/.test(p),
-    Number: /\d/.test(p),
-    Symbol: /[^A-Za-z0-9]/.test(p),
-  };
-  $("#rules").innerHTML =
-    Object.values(rules).filter(Boolean).length +
-    " of 5 rules met<br>" +
-    Object.entries(rules)
-      .map(([label, ok]) => (ok ? "✓ " : "○ ") + label)
-      .join("<br>");
-}
-$("#password").oninput = checkPassword;
-checkPassword();
