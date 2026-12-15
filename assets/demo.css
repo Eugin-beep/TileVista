@@ -1,0 +1,267 @@
+.try {
+  display: inline-block;
+  margin-left: 24px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid;
+}
+#inspiration,
+#demo {
+  padding: 64px var(--pad);
+}
+#demo {
+  background: #ebe7de;
+}
+#demo small {
+  color: #766347;
+  margin-bottom: 18px;
+}
+#materials.rail,
+.rail {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  margin-top: 30px;
+  scrollbar-width: thin;
+  scrollbar-color: #a89d8b transparent;
+  padding-bottom: 20px;
+}
+.rail > * {
+  flex: 0 0 29%;
+  scroll-snap-align: start;
+}
+#gallery > * {
+  flex-basis: 35%;
+}
+#gallery img {
+  aspect-ratio: 1.5;
+}
+.scrollbuttons {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+.scrollbuttons button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #aaa;
+}
+.scrollbuttons button:hover,
+.toolbar button:hover {
+  background: #dcd4c6;
+}
+.scrollbuttons button:first-child {
+  transform: rotate(180deg);
+}
+#welcome,
+#studio {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 30px;
+  margin-top: 32px;
+}
+#dropzone,
+.example {
+  border-radius: 16px;
+  padding: 30px;
+}
+#dropzone {
+  border: 1px dashed #8a8274;
+  text-align: center;
+  background: #f9f8f481;
+}
+#dropzone.over {
+  background: white;
+}
+#dropzone > svg {
+  width: 34px;
+  height: 34px;
+}
+#dropzone p {
+  max-width: 390px;
+  margin: 16px auto;
+  color: #60594e;
+}
+#dropzone p:last-child,
+#choices p:last-child {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+#snap,
+.testTile {
+  display: inline-flex;
+  margin-left: 18px;
+}
+.example {
+  background:
+    linear-gradient(transparent 60%, #150d08a1),
+    url(bath.jpg) 70% center/cover;
+  display: flex;
+  align-items: end;
+  color: white;
+  font: 26px Georgia;
+}
+#demo .pill {
+  background: var(--ink);
+  color: white;
+}
+#demo .pill:hover {
+  background: #594933;
+}
+#preview {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+#preview.editing {
+  touch-action: none;
+  cursor: crosshair;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+.toolbar button {
+  border: 1px solid #aca393;
+  border-radius: 30px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+.toolbar button[aria-pressed="true"] {
+  background: var(--ink);
+}
+#choices {
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 24px;
+}
+#studio {
+  grid-template-columns: minmax(0, 1.7fr) minmax(345px, 1fr);
+  align-items: start;
+}
+#choices .row label {
+  width: 50%;
+}
+#choices select {
+  margin-bottom: 0;
+}
+#choices p {
+  color: #635942;
+  font-size: 14px;
+}
+#swatches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+#swatches button {
+  font-size: 13px;
+  align-self: start;
+}
+#swatches img {
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 9px;
+}
+#swatches [aria-pressed="true"] {
+  background: none;
+  color: inherit;
+  font-weight: bold;
+}
+#swatches [aria-pressed="true"] img {
+  outline: 2px solid;
+  outline-offset: 3px;
+}
+#demo input[type="range"] {
+  padding: 0;
+  accent-color: #443a29;
+}
+#demo label {
+  display: block;
+  margin-top: 18px;
+}
+#demo .row label {
+  margin-top: 0;
+}
+#feedback:empty {
+  display: none;
+}
+@media (max-width: 1050px) {
+  nav {
+    gap: 14px;
+  }
+  .rail > *,
+  #gallery > * {
+    flex-basis: 42%;
+  }
+}
+@media (max-width: 850px) {
+  #welcome,
+  #studio {
+    grid-template-columns: 100%;
+    gap: 18px;
+  }
+  .example {
+    min-height: 205px;
+  }
+  #choices {
+    padding: 18px;
+  }
+}
+@media (max-width: 680px) {
+  #demo,
+  #inspiration {
+    padding: 40px var(--pad);
+  }
+  .rail > *,
+  #gallery > * {
+    flex-basis: 74%;
+  }
+  #materials.rail,
+  .rail {
+    gap: 14px;
+  }
+  .scrollbuttons button {
+    width: 30px;
+    height: 30px;
+  }
+  .scrollbuttons svg {
+    width: 16px;
+  }
+  #collections .row,
+  #demo > .row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  #collections .link {
+    order: 1;
+  }
+  #collections .scrollbuttons {
+    order: 2;
+  }
+  .try {
+    margin: 16px 0 0;
+    width: fit-content;
+    display: block;
+  }
+  #dropzone {
+    padding: 24px 12px;
+  }
+  #snap {
+    margin: 16px auto;
+    display: flex;
+  }
+  .toolbar button {
+    padding: 9px;
+    font-size: 12px;
+  }
+  #sample {
+    padding: 15px;
+  }
+}

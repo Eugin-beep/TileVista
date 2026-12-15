@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TileVista — Architectural tiles</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/site.js"></script>
+    <link rel="stylesheet" href="assets/demo.css" />
+    <script defer src="assets/demo.js"></script>
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M2 12h19m-7-7 7 7-7 7" />
+      </symbol>
+      <symbol id="lens" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7.5" />
+        <path d="m16 16 6 6" />
+      </symbol>
+    </svg>
+    <main>
+      <section id="home">
+        <header>
+          <a class="brand" href="#home"
+            ><svg viewBox="0 0 36 36">
+              <path
+                d="M2 10 18 2l16 8-16 8zM2 17l16 8 16-8M2 24l16 8 16-8"
+              /></svg
+            >TileVista</a
+          >
+          <nav>
+            <a href="#collections">Collections</a
+            ><a href="#inspiration">Inspiration</a><a href="#demo">Demo</a
+            ><button data-open="tools">Project tools</button
+            ><button data-open="contact">Contact</button>
+          </nav>
+          <div class="actions">
+            <button aria-label="Search tiles" data-open="catalog">
+              <svg><use href="#lens" /></svg>
+            </button>
+            <button class="bag" data-open="basket">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3" /></svg
+              >Samples <span id="count">0</span>
+            </button>
+            <button id="menu" aria-label="Menu" aria-expanded="false">
+              <svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22" /></svg>
+            </button>
+          </div>
+        </header>
+        <div class="copy">
+          <small>Architectural tiles</small>
+          <h1>Timeless tiles.<br /><em>Modern spaces.</em></h1>
+          <p>Discover premium tiles for walls, floors and outdoor spaces.</p>
+          <a class="pill" href="#collections"
+            >Explore collections <svg><use href="#arrow" /></svg
+          ></a>
+          <a class="try" href="#demo">Try room demo ↗</a>
+        </div>
+        <div class="controls">
+          <button aria-label="Previous room" class="circle flip">
+            <svg><use href="#arrow" /></svg></button
+          ><button aria-label="Next room" class="circle">
+            <svg><use href="#arrow" /></svg></button
+          ><span id="page">01</span><span id="track"></span>02
+          <button id="feature"></button>
+        </div>
+      </section>
+      <section id="collections">
+        <div class="row">
+          <h2>Tile collections</h2>
+          <div class="scrollbuttons" data-rail="materials"></div>
+          <button class="link" data-open="catalog">
+            View all tiles <svg><use href="#arrow" /></svg>
+          </button>
+        </div>
+        <div class="rail" id="materials"></div>
+      </section>
+      <section id="demo" data-detection="enabled">
+        <small>Interactive demo</small>
+        <div class="row">
+          <h2>See tiles in your space</h2>
+          <button id="replace" class="link" hidden>Change photo</button>
+        </div>
+        <div id="welcome">
+          <div id="dropzone">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 16v5h18v-5M12 16V2m-6 6 6-6 6 6" />
+            </svg>
+            <h3>Bring your room to life</h3>
+            <p>
+              Drop a photo here or choose one to find matching tiles. Your photo
+              stays on this device.
+            </p>
+            <button class="pill" id="upload">
+              Upload photo <svg><use href="#arrow" /></svg>
+            </button>
+            <button class="link" id="snap">Take a photo</button>
+            <p>JPG, PNG or WebP · Up to 20 MB</p>
+          </div>
+          <button class="example" data-scene="0">Try a sample room ↗</button>
+        </div>
+        <input
+          type="file"
+          id="file"
+          accept="image/jpeg,image/png,image/webp"
+          hidden
+        />
+        <input
+          type="file"
+          id="camera"
+          accept="image/*"
+          capture="environment"
+          hidden
+        />
+        <p role="status" id="feedback"></p>
+        <div id="studio" hidden>
+          <div>
+            <canvas
+              id="preview"
+              aria-label="Tile preview on your photo"
+            ></canvas>
+            <div class="row toolbar">
+              <button id="original" aria-pressed="false">Show original</button
+              ><button id="edit" aria-pressed="false">Adjust area</button
+              ><button id="download">Save preview ↓</button>
+            </div>
+            <div id="brushes" hidden>
+              <p>Drag over the photo to add or remove tiles.</p>
+              <div class="toolbar">
+                <button id="paint" aria-pressed="true">Paint</button
+                ><button id="erase" aria-pressed="false">Erase</button
+                ><button id="clear">Clear area</button
+                ><button id="reset">Reset area</button>
+              </div>
+              <label
+                >Brush size<input
+                  type="range"
+                  min="1"
+                  max="22"
+                  value="6"
+                  id="radius"
+              /></label>
+            </div>
+          </div>
+          <div id="choices">
+            <div class="row">
+              <label>Space<select id="space"></select></label
+              ><label
+                >Surface<select id="surface">
+                  <option>Wall</option>
+                  <option>Floor</option>
+                  <option>Facade</option>
+                </select></label
+              >
+            </div>
+            <h3>Suggested finishes</h3>
+            <p id="reason"></p>
+            <div id="swatches"></div>
+            <label
+              >Tile scale<input
+                id="scale"
+                type="range"
+                min="8"
+                max="55"
+                value="24"
+            /></label>
+            <div class="row">
+              <button class="pill" id="sample">Add sample +</button
+              ><button class="link" id="info">Tile details ↗</button>
+            </div>
+            <p>
+              Visual estimate only. Confirm suitability for wet areas and
+              exterior use before ordering.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="inspiration">
+        <div class="row">
+          <h2>Room inspiration</h2>
+          <div class="scrollbuttons" data-rail="gallery"></div>
+        </div>
+        <p>Choose a space to try different finishes in the demo.</p>
+        <div class="rail" id="gallery"></div>
+      </section>
+    </main>
+    <footer>
+      <a href="#home">TileVista ↑</a
+      ><button data-open="tools">Project tools</button
+      ><button data-open="security">Password demo</button
+      ><button data-open="contact">Contact us</button>
+    </footer>
+    <dialog id="catalog">
+      <h2>All tiles</h2>
+      <input
+        type="search"
+        id="query"
+        placeholder="Search tiles or finishes"
+        aria-label="Search tiles or finishes"
+      />
+      <div id="filters"></div>
+      <div id="results"></div>
+    </dialog>
+    <dialog id="detail"></dialog>
+
+    <dialog id="basket">
+      <h2>Your samples</h2>
+      <div id="items"></div>
+      <button class="pill" id="request" data-open="checkout">
+        Request samples →
+      </button>
+    </dialog>
+    <dialog id="checkout">
+      <h2>Request samples</h2>
+      <form data-api="sample-requests">
+        <label
+          >Full name<input
+            name="customer_name"
+            required
+            minlength="2"
+            maxlength="160" /></label
+        ><label
+          >Shipping address<textarea
+            name="shipping_address"
+            minlength="5"
+            maxlength="500"
+            required
+          ></textarea></label
+        ><label
+          >Project ID (optional)<input
+            name="project_id"
+            maxlength="100" /></label
+        ><button class="pill">Send request</button><output></output>
+      </form>
+    </dialog>
+    <dialog id="contact">
+      <h2>Contact us</h2>
+      <form data-api="contact-inquiries">
+        <label
+          >Name<input
+            name="name"
+            required
+            minlength="2"
+            maxlength="120" /></label
+        ><label>Email<input type="email" name="email" required /></label
+        ><label
+          >Phone<input
+            type="tel"
+            name="phone"
+            minlength="7"
+            maxlength="30"
+            required /></label
+        ><label
+          >Message<textarea
+            name="message"
+            required
+            minlength="5"
+            maxlength="3000"
+          ></textarea></label
+        ><button class="pill">Send inquiry</button><output></output>
+      </form>
+    </dialog>
+    <dialog id="tools">
+      <h2>Project tools</h2>
+      <h3>Tile calculator</h3>
+      <form id="estimate">
+        <label
+          >Area in m²<input
+            type="number"
+            required
+            min="0.01"
+            step="any" /></label
+        ><label
+          >Tile size in cm<select>
+            <option value=".72">60 × 120</option>
+            <option value=".64">80 × 80</option>
+            <option value=".36">60 × 60</option>
+            <option value=".09">30 × 30</option>
+          </select></label
+        ><button class="pill">Calculate</button><output></output>
+      </form>
+      <h3>Site weather</h3>
+      <form id="weather">
+        <label
+          >Latitude<input
+            required
+            type="number"
+            step="any"
+            min="-90"
+            max="90"
+            value="13.08" /></label
+        ><label
+          >Longitude<input
+            required
+            type="number"
+            step="any"
+            min="-180"
+            max="180"
+            value="80.27" /></label
+        ><button class="pill">Check weather</button><output></output>
+      </form>
+      <p>Weather by Open-Meteo</p>
+      <h3>Tiles per collection</h3>
+      <div id="chart"></div>
+    </dialog>
+    <dialog id="security">
+      <h2>Password demo</h2>
+      <p>Use a fictional password to test the rules locally.</p>
+      <input
+        type="password"
+        aria-label="Demo password"
+        autocomplete="off"
+        id="password"
+      /><label><input type="checkbox" id="show" /> Show password</label>
+      <div id="rules"></div>
+    </dialog>
+    <dialog id="done">
+      <h2>Thank you</h2>
+      <p></p>
+    </dialog>
+  </body>
+</html>
